@@ -1,0 +1,64 @@
+### Register User
+POST http://localhost:8080/register
+Content-Type: application/json
+
+{
+    "name": "sudipto",
+    "email": "appgraphicscycle1@gmail.com",
+    "password": "123456"
+}
+
+###
+
+### Verify Email
+GET http://localhost:8080/verify-email?token=YOUR_VERIFY_TOKEN
+
+
+### Login User
+POST http://localhost:8080/login
+Content-Type: application/json
+
+{
+    "email": "appgraphicscycle1@gmail.com",
+    "password": "123456"
+}
+
+###
+
+### Protected Route
+GET http://localhost:8080/profile
+Authorization: Bearer YOUR_VERIFY_TOKEN
+
+###
+
+### Forgot Password
+POST http://localhost:8080/forgot-password
+Content-Type: application/json
+
+{
+  "email":"appgraphicscycle1@gmail.com"
+}
+
+###
+
+### Reset Password
+POST http://localhost:8080/reset-password
+Content-Type: application/json
+
+{
+  "token": "YOUR_RESET_TOKEN",
+  "new_password": "newpassword123",
+  "confirm_new_password": "newpassword123"
+}
+
+###
+
+### Change Password
+POST http://localhost:8080/change-password
+Content-Type: application/json
+
+{
+  "current_password": "123456",
+  "new_password": "newpassword123",
+  "confirm_new_password": "newpassword123"
+}

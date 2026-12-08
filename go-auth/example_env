@@ -1,0 +1,16 @@
+APP_PORT=3008
+APP_BASE_URL=http://localhost:3008/auth
+
+DB_HOST=localhost
+DB_PORT=5432
+DB_USER=postgres
+DB_PASSWORD= password
+DB_NAME= db name
+
+JWT_SECRET=your-super-secret-key
+
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+
+SMTP_USER=user@example.com
+SMTP_PASS= xxxx xxxx xxxx xxxx (Google app password)
