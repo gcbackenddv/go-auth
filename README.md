@@ -1,4 +1,4 @@
-# go-auth
+# Go Authentication
 
 A Go authentication API built with Fiber and PostgreSQL. Users register with an email address, verify it through an emailed link, and sign in to receive a JWT valid for 24 hours. The service stores bcrypt password hashes and supports password changes and recovery.
 
